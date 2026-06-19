@@ -2,7 +2,7 @@
 
 ## This project has been initially created with Google AI Studio
 - The problem was that the product was created exclusively with AI and it was a no-code project.
-- As I am happy with the design and idea, which were mine already, I want to recreate this by writing my own code.
+- As I am happy with my design and idea, I want to recreate this by writing my own code.
 
 ### Front End includes:
 - The skeleton in html
