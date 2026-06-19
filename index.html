@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Pepper Pilot</title>
+</head>
+
+<body class="bg-warm-off-white">
+    <!-- Big-Daddy Header Container -->
+    <header class="bg-warm-off-white p-4 flex justify-between items-center fixed top-0 left-0 w-full z-50">
+
+        <!-- Son-Daddy Header Container -->
+        <div class="w-full flex justify-between items-center gap-2">
+
+            <!-- Daughter on the LEFT -->
+            <div class="flex justify-center items-center">
+                <!-- Grand-Babys -->
+                <img class="w-16 h-16 mr-4 ml-2 object-contain" src="public/pepper-pilot-icon.png"
+                    alt="Pepper-Pilot Logo">
+                <a class="font-text-sans text-3xl font-bold tracking-tight text-forest-green" href="index.html">Pepper
+                    <span class="font-text-serif italic font-medium">Pilot</span></a>
+                <nav class="hidden md:flex items-center mt-2">
+                    <ul>
+                        <!-- Blog Link starting > sm-->
+                        <li><a class="ml-4 font-medium text-base text-forest-green " href="">Pepper's Blog</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- Sons on the RIGHT -->
+            <div class="flex justify-end items-center">
+                <!-- Baby Hamburger Mobile -->
+                <button class="text-4xl text-slate-700  md:hidden">☰</button>
+            </div>
+
+            <nav id="desktop-menu" class="hidden md:flex mt-2 items-center gap-4 text-xs">
+                <!-- Baby Dekstop Menu -->
+                <a class="text-forest-green text-base font-medium" href="">Login</a>
+                <button class="bg-forest-green px-10 py-2 mr-2 rounded-3xl text-base font-medium text-warm-off-white"><a
+                        class="" href="">Register</a></button>
+            </nav>
+
+        </div>
+
+        <!-- Dropdown Menu -->
+        <nav id="dropdown-menu" class="hidden">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Pepper's Blog</a></li>
+            </ul>
+            <a href="">Login</a>
+            <button>Register</button>
+        </nav>
+
+
+
+    </header>
+
+
+    <main>
+        <!-- HERO -->
+        <section class="bg-muted-cream pt-24 pb-10 lg:pt-32 lg:pb-32 px-4 lg:px-8 flex items-center">
+            <!-- Big-Grand-Daddy - Hero -->
+            <div class="max-w-screen-xl mx-auto flex flex-col lg:flex-row lg:items-center lg:gap-12">
+
+                <!-- Son Left: Text + Buttons -->
+                <div class="py-8 lg:w-1/2">
+                    <div class="bg-white-grey inline-flex rounded-3xl p-2">
+                        <img class="max-w-4 max-h-4 mt-1 mr-1 ml-1" src="public/line.png" alt="leaf symbol">
+                        <span class="text-forest-green ml-1 font-semibold text-base font-text-sans"> Zero Waste, Maximum
+                            Flavor</span>
+                    </div>
+
+                    <h1 class="mt-12 text-5xl font-text-sans font-bold text-black md:text-7xl lg:text-7xl">Has your kale seen <em
+                            class="font-text-serif text-pepper-red">better days?</em> Let's see how we can save it.</h1>
+                    <p class="mt-4 mb-8 font-text-sans text-dark-grey text-xl md:text-2xl lg:text-2xl">Pepper Pilot tracks your inventory,
+                        predicts
+                        shelf life, and suggests recipes to ensure nothing goes
+                        to
+                        waste.</p>
+
+
+                    <div class="flex flex-col max-w-xs m-auto md:flex-row gap-4 md:max-w-none md:mx-0 gap-4">
+                        <button
+                            class="bg-forest-green px-10 py-4 rounded-full text-xl font-medium text-warm-off-white">Register
+                            Now</button>
+                        <button
+                            class="border-2 border-forest-green px-10 py-4 rounded-full text-lg font-medium text-forest-green">Learn
+                            More</button>
+                    </div>
+
+                </div>
+
+                <!-- Daughter - Right: Image + Alert (hidden on mobile) -->
+                <div class="hidden lg:block relative mt-12 md:mt-12">
+                    <img class="w-148 h-148 rounded-3xl object-cover rotate-3" src="public/stocksnap-flat-lay-2583212_1280.jpg"
+                        alt="Image of a healty meal presented on beautiful plating">
+
+
+                    <div class="absolute bottom-1 left-1 bg-white rounded-2xl p-10 flex items-center gap-3 shadow-md -rotate-3 h-22 mt-20">
+                        <div class="bg-pepper-red rounded-full p-2">
+                            <span class="text-white text-2xl">🕑</span>
+                        </div>
+                        <div>
+                            <p class="text-base font-semibold text-light-grey uppercase tracking-wide">SHELF LIFE ALERT</p>
+                            <p class="font-bold text-base">Spinach: 1 Day Left</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        
+        <section class="p-6 pt-24 mb-16">
+            <div class="flex flex-col justify-center items-center p-4 mb-8">
+                <span class="text-base font-medium font-text-sans text-forest-green">YOUR KITCHEN AT A GLANCE</span>
+                <h2 class="p-6 m-auto text-center text-5xl font-text-sans font-bold text-black">Master Your Fridge in
+                    Seconds</h2>
+                <p class="font-text-sans text-dark-grey text-xl text-center">Track shelf life and rescue ingredients
+                    before they go to waste.</p>
+            </div>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 px-4 max-w-6xl mx-auto">
+
+                <!-- Spinach -->
+                <div class="flex items-center gap-4 bg-warm-off-white rounded-3xl p-2 shadow-sm w-full">
+                    <img class="w-28 h-28 object-cover rounded-3xl object-cover flex-shrink-0" src="public/spinach.jpg"
+                        alt="image of a boul of fresh spinach leaves">
+                    <div class="flex flex-col gap-2 flex-1">
+                        <div class="flex justify-between items-center gap-4">
+                            <h4 class="font-bold font-text-sans text-lg text-black ">Spinach</h4>
+                            <span class="font-medium font-text-sans text-pepper-red">1 DAY LEFT</span>
+                        </div>
+
+                        <!-- Progress bar -->
+                        <div class="w-full bg-white-grey rounded-full h-2">
+                            <div class="bg-pepper-red h-2 rounded-full w-1/12"></div>
+                        </div>
+                        <span class="font-bold font-text-sans text-pepper-red">Rescue > </span>
+                    </div>
+                </div>
+
+
+                <!-- Eggs -->
+                <div class="mt-6 flex items-center gap-4 bg-warm-off-white rounded-3xl p-2 shadow-sm w-full">
+                    <img class="w-28 h-28 object-cover rounded-3xl object-cover flex-shrink-0" src="public/eggs.jpg"
+                        alt="image of a carton of eggs">
+                    <div class="flex flex-col gap-2 flex-1">
+                        <div class="flex justify-between items-center gap-4">
+                            <h4 class="font-bold font-text-sans text-lg text-black ">Eggs</h4>
+                            <span class="font-medium font-text-sans text-warning-orange">3 DAY LEFT</span>
+                        </div>
+
+                        <!-- Progress bar -->
+                        <div class="w-full bg-white-grey rounded-full h-2">
+                            <div class="bg-warning-orange h-2 rounded-full w-3/12"></div>
+                        </div>
+                        <span class="font-bold font-text-sans text-warning-orange">Rescue > </span>
+                    </div>
+                </div>
+
+                <!-- Asparagus -->
+
+                <div class="mt-6 flex items-center gap-4 bg-warm-off-white rounded-3xl p-2 shadow-sm w-full">
+                    <img class="w-28 h-28 object-cover rounded-3xl object-cover flex-shrink-0"
+                        src="public/asparagus.jpg" alt="image of a fresh bundle of asparagus">
+                    <div class="flex flex-col gap-2 flex-1">
+                        <div class="flex justify-between items-center gap-4">
+                            <h4 class="font-bold font-text-sans text-lg text-black ">Asparagus</h4>
+                            <span class="font-medium font-text-sans text-forest-green">7 DAYS LEFT</span>
+                        </div>
+
+                        <!-- Progress bar -->
+                        <div class="w-full bg-white-grey rounded-full h-2">
+                            <div class="bg-forest-green h-2 rounded-full w-3/12"></div>
+                        </div>
+                        <span class="font-bold font-text-sans text-forest-green">Rescue > </span>
+                    </div>
+                </div>
+
+                <!--  Radishes -->
+
+                <div class="mt-6 flex items-center gap-4 bg-warm-off-white rounded-3xl p-2 shadow-sm w-full">
+                    <img class="w-28 h-28 object-cover rounded-3xl object-cover flex-shrink-0" src="public/radishes.jpg"
+                        alt="image of a fresh crate of radishes">
+                    <div class="flex flex-col gap-2 flex-1">
+                        <div class="flex justify-between items-center gap-4">
+                            <h4 class="font-bold font-text-sans text-lg text-black ">Radishes</h4>
+                            <span class="font-medium font-text-sans text-forest-green">5 DAYS LEFT</span>
+                        </div>
+
+                        <!-- Progress bar -->
+                        <div class="w-full bg-white-grey rounded-full h-2">
+                            <div class="bg-forest-green h-2 rounded-full w-3/12"></div>
+                        </div>
+                        <span class="font-bold font-text-sans text-forest-green">Rescue > </span>
+                    </div>
+                </div>
+
+                <!-- Bananas -->
+
+                <div class="mt-6 flex items-center gap-4 bg-warm-off-white rounded-3xl p-2 shadow-sm w-full">
+                    <img class="w-28 h-28 object-cover rounded-3xl object-cover flex-shrink-0" src="public/bananas.jpg"
+                        alt="image of a bunch of bananas">
+                    <div class="flex flex-col gap-2 flex-1">
+                        <div class="flex justify-between items-center gap-4">
+                            <h4 class="font-bold font-text-sans text-lg text-black ">Bananas</h4>
+                            <span class="font-medium font-text-sans text-warning-orange">3 DAYS LEFT</span>
+                        </div>
+
+                        <!-- Progress bar -->
+                        <div class="w-full bg-white-grey rounded-full h-2">
+                            <div class="bg-warning-orange h-2 rounded-full w-3/12"></div>
+                        </div>
+                        <span class="font-bold font-text-sans text-warning-orange">Rescue > </span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="bg-warm-off-white">
+
+        <p>PLACEHOLDER FOR FOOTER</p>
+
+    </footer>
+
+    </footer>
+
+</body>
+
+</html>

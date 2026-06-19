@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Outfit';
+    src: url(src/Outfit/Outfit-VariableFont_wght.ttf) format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url(src/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf) format('truetype');
+    font-weight: 400 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url(src/Playfair_Display/PlayfairDisplay-Italic-VariableFont_wght.ttf) format('truetype');
+    font-weight: 400 900;
+    font-style: italic;
+}
+
+@theme {
+    /* 1. Costum brand colors */
+  --color-forest-green: #1B5E20;
+  --color-pepper-red: #D32F2F;
+  --color-warm-off-white: #FDFCFB;
+  --color-muted-cream: #F9F7F2;
+  --color-warning-orange: #F39C12;
+  --color-dark-grey: #314158;
+  --color-light-grey: #6e7e95;
+  --color-white-grey: #e3e7dc;
+  --color-black: #0f172b;
+
+  /* 2. Custom font families */
+  --font-text-sans: 'Outfit', sans-serif;
+  --font-text-serif: 'Playfair Display', serif;
+ 
+
+  /* 3. Button Radius */
+  --radius-3xl: 1.5rem;
+}
